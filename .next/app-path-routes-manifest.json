@@ -1,0 +1,12 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/appointment/route": "/api/appointment",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/about/page": "/about",
+  "/services/home-renovation/page": "/services/home-renovation",
+  "/services/furniture/page": "/services/furniture",
+  "/appointment/page": "/appointment",
+  "/services/electrical/page": "/services/electrical",
+  "/services/office-setup/page": "/services/office-setup"
+}
