@@ -1,7 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Freelance/final%20artha/Artha-Bussiness/my-app/components/loading.tsx"],"sourcesContent":["export default function Loading() {\n  return (\n    <div className=\"min-h-screen bg-gradient-to-br from-[#C9E4F7] to-[#E0C3FC] flex items-center justify-center\">\n      <div className=\"text-center\">\n        <div className=\"inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-primary\"></div>\n        <p className=\"mt-4 text-foreground font-medium\">Loading...</p>\n      </div>\n    </div>\n  )\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAI,WAAU;;;;;;8BACf,8OAAC;oBAAE,WAAU;8BAAmC;;;;;;;;;;;;;;;;;AAIxD","debugId":null}},
-    {"offset": {"line": 47, "column": 0}, "map": {"version":3,"sources":["file:///D:/Freelance/final%20artha/Artha-Bussiness/my-app/app/loading.tsx"],"sourcesContent":["import Loading from \"@/components/loading\"\n\nexport default function GlobalLoading() {\n  return <Loading />\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8OAAC,iIAAO;;;;;AACjB","debugId":null}}]
-}
